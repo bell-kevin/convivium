@@ -2,7 +2,7 @@
 
 # convivium
 
-https://cooktime.org
+https://bell-kevin.github.io/convivium/
 
 **Every dish, done at the same time.**
 
